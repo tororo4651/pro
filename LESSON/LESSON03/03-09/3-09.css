@@ -1,0 +1,30 @@
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+/*gridでレイアウトすることを想定した初期スタイル*/
+.btns {
+  display: grid; /*grid化*/
+  justify-content: center; /*gridアイテムを水平方向に中央揃え*/
+	background: #e7e7e7;
+}
+@media (min-width: 768px) {
+	.btns {
+		grid-auto-flow: column; /*gridアイテムの自動配置方向を水平方向に変更*/
+	}
+}
+.btns__item {
+	margin: 10px;
+  width: 80vw;/*%単位では幅サイズが取れないためvwに変更*/
+  max-width: 300px;
+	border: 1px dashed #999;
+}
+.btn {
+	display: block;
+	padding: 15px;
+	background: skyblue;
+	border-radius: 8px;
+	text-align: center;
+	text-decoration: none;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>22-07</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="22-07.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Oswald&display=swap" rel="stylesheet">
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // ハンバーガーメニューボタンがクリックされた時
+      document.querySelector('.hamburger').addEventListener('click', function() {
+        // "is-open" classがついているかどうかを expanded に格納
+        const expanded = this.classList.contains('is-open');
+        // ボタンテキストのDOMをbtnTxtに格納
+        const btnTxt = document.querySelector('.hamburger__txt');
+        // メニューのDOMをgnavに格納
+        const gnav = document.querySelector('.gnav');
+  
+        // もし expanded が falseだったら（メニューが非表示）
+        if (!expanded) {
+          this.classList.add('is-open'); //'is-open' classを追加
+          btnTxt.textContent = 'Close'; //ボタンテキストを'Close'に変更
+          gnav.style.display = 'block'; //メニューを表示
+        // もし expanded が trueだったら（メニューが展開済）
+        } else {
+          this.classList.remove('is-open'); //'is-open' classを削除
+          btnTxt.textContent = 'Menu'; //ボタンテキストを'Menu'に変更
+          gnav.style.display = 'none'; //メニューを非表示
+        }
+      });
+    });
+  </script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo header__logo"><a href="#">Grass Field</a></h1>
+    <button type="button" class="hamburger">
+      <span class="hamburger__line"></span>
+      <span class="hamburger__txt">Menu</span>
+    </button>
+    <nav class="gnav">
+      <ul class="gnav__list">
+        <li class="gnav__item"><a href="#" class="gnav__link">Grass Fieldとは</a></li>
+        <li class="gnav__item"><a href="#" class="gnav__link">事業案内</a></li>
+        <li class="gnav__item"><a href="#" class="gnav__link">会社概要</a></li>
+        <li class="gnav__item"><a href="#" class="gnav__link">商品一覧</a></li>
+        <li class="gnav__item"><a href="#" class="gnav__link">よくあるご質問</a></li>
+        <li class="gnav__item"><a href="#" class="gnav__link">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+</body>
+</html>

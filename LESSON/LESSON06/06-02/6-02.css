@@ -1,0 +1,34 @@
+/*----------------------------------------
+	Container
+----------------------------------------*/
+
+.container {
+  max-width: 1440px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+
+
+
+/*----------------------------------------
+	Aspect Ratio
+----------------------------------------*/
+
+.map iframe {
+  /* width: 100%; */
+  /* width属性の固定値を上書き */
+  /* height: auto; */
+  /* height属性の固定値を上書き */
+  /* aspect-ratio: 16 / 9; */
+}
+
+
+
+
+/* 練習  padding-topハック */
+
+.map {
+  max-width: 700px;
+  margin-inline: auto;
+}

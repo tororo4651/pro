@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>12-14</title>
+
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="12-14.css">
+
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function() {
+// ファイルが選択されたら
+document.querySelector('input[type="file"]').addEventListener('change', function() {
+  // この要素のfilesプロパティ情報を変数「file」に格納
+  const file = this.files[0];
+
+  // fileNameというclassのついたpタグのテキストをファイル名情報に置き換える
+  document.querySelector('p.fileName').textContent = file.name;
+});
+});
+
+</script>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+  <h1>ファイルアップロード</h1>
+
+  <div class="inputField">
+    <label class="fileUpload" tabindex="0">
+      <input type="file" name="file" accept="image/*">画像ファイルを選択
+    </label>
+
+    <p class="fileName">選択されていません</p>
+  </div>
+
+</div>
+
+
+
+
+</body>
+</html>
