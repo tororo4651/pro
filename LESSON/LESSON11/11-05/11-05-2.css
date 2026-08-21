@@ -1,0 +1,77 @@
+@charset "UTF-8";
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 30px;
+}
+
+.tableWrapper {
+  width: 100%;
+  height: 300px;
+  /* 縦スクロールのために高さを固定 */
+  overflow: auto;
+  /* sticky の包含ブロック化 */
+}
+
+.table05 {
+  width: 920px;
+  /* 横スクロールのために幅を固定 */
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.table05 th,
+.table05 td {
+  padding: 10px;
+  border: 20px solid #ccc;
+}
+
+.table05 thead th {
+  position: sticky;
+  top: 0;
+  background: #ddd;
+}
+
+.table05 thead th:first-child {
+  left: 0;
+  z-index: 1;
+}
+
+.table05 tbody th {
+  position: sticky;
+  left: 0;
+  background: #f7f7f7;
+}
+
+/* 固定要素の罫線を補う */
+/* 表組みの th を sticky 表示しても罫線はスクロールしてしまい罫線分だけスクロールするコンテンツが見えてしまうため、疑似要素で罫線を補っています。 */
+thead th::before {
+  position: absolute;
+  top: -20px;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 20px;
+  background-color: #ccc;
+}
+
+thead th:first-child::after,
+tbody th::before {
+  position: absolute;
+  top: 0;
+  left: -20px;
+  z-index: 1;
+  width: 20px;
+  height: 100%;
+  background-color: #ccc;
+}
+
+tbody th::before {
+  position: absolute;
+  top: 0;
+  left: -20px;
+  z-index: 1;
+  width: 20px;
+  height: 100%;
+  background-color: #ccc;
+}/*# sourceMappingURL=11-05-2.css.map */

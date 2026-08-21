@@ -1,0 +1,32 @@
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 30px;
+}
+
+.tableWrapper {
+
+}
+
+.table05 {
+
+}
+
+.table05 th,
+.table05 td {
+  padding: 10px;
+  border: 20px solid #ccc;
+}
+
+.table05 thead th {
+  background: #ddd;
+}
+
+.table05 tbody th {
+  background: #f7f7f7;
+}
+
+
+
+/* 固定要素の罫線を補う */
+/* 表組みの th を sticky 表示しても罫線はスクロールしてしまい罫線分だけスクロールするコンテンツが見えてしまうため、疑似要素で罫線を補っています。 */
